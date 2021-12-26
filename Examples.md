@@ -1,16 +1,16 @@
 ## Example Manifest
 ```yaml
 include:
-  - file: settings.json
+  - path: settings.json
 exclude:
-  - file: gitignore
+  - path: gitignore
 destination: ~/.config/foo
 ```
 
 ## Multi-platform Manifest
 ```yaml
 include:
-  - file: settings.json
+  - path: settings.json
 windows:
   - destination: %appdata%/foo
 macos:
